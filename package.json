@@ -1,0 +1,17 @@
+{
+  "name": "aws-event-reminder",
+  "version": "1.0.0",
+  "description": "Lightweight AWS health and event reminder service",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "health-check": "node src/health-check.js",
+    "event-reminder": "node src/event-reminder.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1"
+  },
+  "type": "module"
+}
